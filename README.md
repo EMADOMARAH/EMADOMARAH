@@ -1,99 +1,91 @@
- <!--
- is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-
-<h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/emad-omarah-57125314b/" target="_blank" rel="noopener noreferrer">Emad Omarah</a> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" />
-
-<h3 align="center">
-  A passionate Mobile developer from Egypt
-
-</h3>
-
- <p id="header" align="center">
-  <img src="https://media.giphy.com/media/p4NLw3I4U0idi/giphy.gif" width="200"/>
+<p align="center">
+  <img src="assets/emad-omarah-fintech-banner.png" alt="Emad Omarah — Senior Android Engineer specializing in FinTech and payment acceptance" width="100%" />
 </p>
 
+<h1 align="center">Emad Omarah</h1>
 
-<br/> 
-A mobile app developer is able to create software for phones and tablets, and is familiar with the newest technologies in the mobile world. Mobile development requires staying in the mobile head space, meaning that it's even more important than with other hardware contexts to optimize performance, battery, network, and memory management. A developer must be also aware of how to deal with device fragmentation,often working closely with a designer to achieve the best user experience (UX) results.
-
-<br/><br/>
- 
-  
-<h4 align="center">Visitor's count 👀</h4>
-<p align="center"><img src="https://profile-counter.glitch.me/{EMADOMARAH}/count.svg" alt="yuebaix :: Visitor's Count" /></p>
-<br/>
-
- 
- <p align="center">
-  <a href="https://www.linkedin.com/in/emad-omarah-57125314b/">
-   <img src="https://img.icons8.com/color/48/000000/linkedin.png" width="3.5%"/>
-    </a><span>&nbsp;</span>
-   <a href="https://www.facebook.com/profile.php?id=100006371019347">
-   <img src="https://img.icons8.com/color/48/000000/facebook.png" width="3.5%"/>
-    </a><span>&nbsp;</span>
-  <a href="https://twitter.com/EmadOmarah">
-    <img src="https://img.icons8.com/color/48/000000/twitter.png" width="3.5%"/>
-  </a><span>&nbsp;</span>
-  <a href="https://www.instagram.com/emad_omarah/">
-    <img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" width="3.5%"/>
-  </a><span>&nbsp;</span>
-  <a href="emadomarah2020@gmail.com">
-    <img src="https://img.icons8.com/fluent/48/000000/gmail.png" width="3.5%"/>
-  </a><span>&nbsp;</span>
-  <a href="https://github.com/EMADOMARAH">
-    <img src="https://img.icons8.com/fluent/48/000000/github.png" width="3.5%"/>
-  </a><span>&nbsp;</span>
+<p align="center">
+  <strong>Senior Android Engineer · FinTech & Payment Acceptance</strong>
 </p>
- 
- <br/>
- 
- 
- ## Skills 
-![](https://img.shields.io/badge/Code-JAVA-informational?style=flat&logo=java&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-kotlin-informational?style=flat&logo=kotlin&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-Android-informational?style=flat&logo=android&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-git-informational?style=flat&logo=git&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-github-informational?style=flat&logo=github&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-firebase-informational?style=flat&logo=firebase&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-gradle-informational?style=flat&logo=gradle&logoColor=white&color=ffffff)
-![](https://img.shields.io/badge/Code-postman-informational?style=flat&logo=postman&logoColor=white&color=ffffff)
- 
- <br/>
- 
- # Key things I've dealt with:
-- Clean Architecture
-- Google Architecture components
-- MVP/MVVM/MVC
-- Single Activity
-- Dagger
-- Firebase/Room/SQLite/MySql
-- RxJava/Coroutines
-- GoogleMap
-- Retrofit/Volley
-- Flutter
-- Bloc
-- Fragments 
- 
 
-  <br/>
+<p align="center">
+  I build reliable Android payment products that work across terminals, hosts, acquirers, and markets.
+</p>
 
- <p align="center"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif" /></p>
+<p align="center">
+  <a href="mailto:emadomarah2020@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-173B70?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/emad-omarah-57125314b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/EmadOmarah"><img alt="X" src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" /></a>
+</p>
 
- 
-  <br>
-  
-| [![Emad's github stats](https://github-readme-stats.vercel.app/api?username=EMADOMARAH&show_icons=true&theme=tokyonight)](https://www.linkedin.com/in/emad-omarah-57125314b/?tab=repositories) | [![Aditya GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=EMADOMARAH&theme=tokyonight)](https://www.linkedin.com/in/emad-omarah-57125314b/?tab=repositories) |
+## About me
+
+I'm a Senior Android Engineer with 5+ years of experience building production mobile applications, with a primary focus on **FinTech, payment acceptance, and payment-agnostic Android solutions**.
+
+My work has included a core engineering role in delivering payment acceptance applications and integrations for multiple leading banks in Egypt, alongside payment-host integrations across Egypt and Libya. I focus on turning complex transaction requirements into maintainable Android products that remain dependable across different terminal, host, and deployment environments.
+
+Beyond payments, I have also delivered Android solutions for supply-chain and warehouse operations through previous roles and freelance projects.
+
+## Payment engineering focus
+
+- Android payment acceptance applications for dedicated payment terminals
+- Payment-agnostic architecture across banks, acquirers, hosts, and device environments
+- EMV transaction flows and contactless/NFC payment experiences
+- POS and Android payment-terminal integration
+- ISO 8583 messaging and payment-host integration
+- Gateway, IPN, and transaction-lifecycle integration
+- PCI-aware mobile engineering and secure handling of payment data
+- Certification, UAT, production support, and integration troubleshooting
+
+> My enterprise payment work is mostly private. This profile focuses on the engineering capabilities and public work that I can share.
+
+## Android engineering
+
+| Area | Technologies and practices |
 | --- | --- |
-| [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EMADOMARAH&theme=tokyonight)](https://www.linkedin.com/in/emad-omarah-57125314b/?tab=repositories) | [![Github Stars](https://github-readme-stats.vercel.app/api?username=EMADOMARAH&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight)](https://www.linkedin.com/in/emad-omarah-57125314b/?tab=repositories) |
+| Languages | Kotlin, Java, Dart |
+| Android | Android SDK, XML, View Binding, Fragments, Services, device integrations |
+| Architecture | Clean Architecture, MVVM, MVI, MVP, modular and payment-agnostic design |
+| Asynchronous work | Kotlin Coroutines, Flow, StateFlow, LiveData, RxJava |
+| Dependency injection | Hilt, Dagger |
+| Networking | Retrofit, OkHttp, REST APIs, host and gateway integrations |
+| Local data | Room, SQLite, SharedPreferences |
+| Delivery | Gradle, Git, GitHub, Postman, debugging and production support |
 
-[![Emad's GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=EMADOMARAH&theme=react-dark&bg_color=000&hide_border=true)](https://www.linkedin.com/in/emad-omarah-57125314b/?tab=repositories)
+## Selected professional impact
 
+- Played a core engineering role in delivering Android payment acceptance applications for multiple leading Egyptian banks.
+- Implemented and supported integrations with different payment hosts and backend environments in Egypt and Libya.
+- Worked across the payment lifecycle, from terminal-side transaction flows to host communication and production issue analysis.
+- Built reusable Android foundations that reduce bank-specific coupling and make payment applications easier to adapt.
+- Applied the same production mindset to supply-chain, warehouse, scanning, and field-operation applications.
 
-<br>
+## Public engineering samples
 
- 
- <h4 align="center">
-  <a href="https://www.linkedin.com/in/emad-omarah-57125314b/?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
-</h4>
- 
+My public repositories are learning projects and reusable samples; enterprise payment applications remain private because of client and security obligations.
+
+| Project | What it demonstrates |
+| --- | --- |
+| [drag_drop_recycler_view](https://github.com/EMADOMARAH/drag_drop_recycler_view) | A focused Kotlin implementation of drag-and-drop behavior in RecyclerView |
+| [fake_store_api](https://github.com/EMADOMARAH/fake_store_api) | Clean Architecture, MVVM, Hilt, Coroutines, StateFlow, Retrofit, and Room |
+| [mvi_architicture_pattern](https://github.com/EMADOMARAH/mvi_architicture_pattern) | A compact Android example of unidirectional MVI state management |
+| [EasyPay](https://github.com/EMADOMARAH/EasyPay) | An early Android transport-payment concept using card and RF-based interaction |
+
+## What I'm open to
+
+- Senior Android engineering roles in FinTech and payment products
+- Android payment acceptance and terminal-integration projects
+- Payment architecture, host integration, and transaction-flow consulting
+- Selected freelance Android projects with meaningful technical ownership
+
+## Let's connect
+
+If you're building an Android payment product, integrating a new host, or modernizing a transaction-heavy mobile application, I'd be glad to talk.
+
+- **Email:** [emadomarah2020@gmail.com](mailto:emadomarah2020@gmail.com)
+- **LinkedIn:** [linkedin.com/in/emad-omarah-57125314b](https://www.linkedin.com/in/emad-omarah-57125314b/)
+- **X:** [@EmadOmarah](https://twitter.com/EmadOmarah)
+
+<p align="center">
+  <sub>Android engineering for payment products that need to work reliably in the real world.</sub>
+</p>
